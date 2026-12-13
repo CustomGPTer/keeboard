@@ -10,7 +10,28 @@
 
 ## About KeeBoard
 
-KeeBoard is a keyboard for Android with no internet permission: UK and US English, glide typing, 3,963 emojis, offline voice typing, clipboard history, split and floating layouts and your own themes. Free, no adverts, no account.
+KeeBoard is a keyboard with no internet permission. One-handed, split and floating layouts, UK and US dictionaries, voice typing worked out on the phone, and your own colours and themes.
+
+### Typing
+
+- **UK and US English:** Over 120,000 word forms each, with completions and spelling suggestions. Auto-correction is off until you turn it on.
+- **Glide typing:** Slide from letter to letter. It is off at first, so turn it on if you like it.
+- **Gestures:** Slide on the space bar to move the cursor, swipe back to delete a word, and hold a key for accents and symbols.
+- **Voice typing on the phone:** English dictation worked out on the phone itself. Nothing is saved as a recording.
+
+### Extras
+
+- **3,963 emojis:** With search, skin tones, favourites and recent ones.
+- **GIFs and stickers:** An offline collection of greetings, and room for your own pictures and GIFs.
+- **Clipboard history:** Optional, and it clears itself after an hour. Pin what you want to keep.
+- **Shortcuts and an editing panel:** Text shortcuts, select, cut, copy, paste, undo, and the date and time.
+
+### Your way
+
+- **One-handed, split and floating:** Move the keyboard to one side, split it for two thumbs, or float a smaller one.
+- **Height and size:** Separate heights for upright and sideways, and sizes for keys, letters and emojis.
+- **Colours and a background:** Your own colours or a picture, with themes you can save and share.
+- **An encrypted backup:** Your settings, words and shortcuts in one file with its own passphrase.
 
 ## Download the KeeBoard APK
 
