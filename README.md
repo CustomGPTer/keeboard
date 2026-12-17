@@ -14,7 +14,7 @@ KeeBoard is a keyboard with no internet permission. One-handed, split and floati
 
 ### Typing
 
-- **UK and US English:** Over 120,000 word forms each, with completions and spelling suggestions. Auto-correction is off until you turn it on.
+- **UK and US English:** Over 120,000 word forms each, with predictive text ranked by how common each word is and the word before, next-word suggestions, and strict auto-correction that fixes only obvious slips.
 - **Glide typing:** Slide from letter to letter. It is off at first, so turn it on if you like it.
 - **Gestures:** Slide on the space bar to move the cursor, swipe back to delete a word, and hold a key for accents and symbols.
 - **Voice typing on the phone:** English dictation worked out on the phone itself. Nothing is saved as a recording.
