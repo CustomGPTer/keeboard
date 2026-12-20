@@ -1,0 +1,23 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.jonjackson.keeboard" android:versionCode="8" android:versionName="1.0.5">
+ <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="36" />
+ <uses-permission android:name="android.permission.RECORD_AUDIO" />
+ <uses-permission android:name="android.permission.VIBRATE" />
+ <application android:label="KeeBoard" android:icon="@drawable/icon" android:theme="@style/KeeTheme" android:allowBackup="false" android:fullBackupContent="false" android:dataExtractionRules="@xml/extraction" android:usesCleartextTraffic="false" android:supportsRtl="true" android:extractNativeLibs="false">
+  <activity android:name=".SettingsActivity" android:exported="true" android:windowSoftInputMode="adjustResize">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+   <intent-filter>
+       <action android:name="uk.jj.torusapps.TORUS_APP" />
+       <category android:name="android.intent.category.DEFAULT" />
+   </intent-filter>
+  </activity>
+  <service android:name=".KeeBoardService" android:label="KeeBoard" android:permission="android.permission.BIND_INPUT_METHOD" android:exported="true">
+   <intent-filter><action android:name="android.view.InputMethod"/></intent-filter>
+   <meta-data android:name="android.view.im" android:resource="@xml/input_method" />
+  </service>
+  <service android:name=".KeeSpellService" android:label="KeeBoard English" android:permission="android.permission.BIND_TEXT_SERVICE" android:exported="true">
+   <intent-filter><action android:name="android.service.textservice.SpellCheckerService"/></intent-filter>
+   <meta-data android:name="android.view.textservice.scs" android:resource="@xml/spellchecker"/>
+  </service>
+  <provider android:name=".MediaProvider" android:authorities="com.jonjackson.keeboard.media" android:exported="false" android:grantUriPermissions="true" />
+ </application>
+</manifest>

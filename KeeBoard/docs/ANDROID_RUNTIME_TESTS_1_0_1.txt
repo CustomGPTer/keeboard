@@ -1,0 +1,111 @@
+KeeBoard 1.0.1 (versionCode 4) — Android 10 (API 29) software emulator, 16 December 2026
+Installed over 1.0.0 in place (Success, no uninstall). APK SHA-256 f75d74949e95e2ca21758ea3de36da34046284da7649a0b98616880ee22307c6
+
+== NavigationChecks
+PASS Actual KeeBoard input connection available
+PASS Empty suggestion bar stays in place
+PASS Idle keyboard is suggestion bar, toolbar and keys
+PASS normal: actual system insets delivered
+PASS normal: bottom content is above navigation
+PASS normal: side controls do not overlap content
+PASS normal: frame wraps content with no extra top band
+MEASURE normal navBottom=126 paddingBottom=0 rootHeight=802 frameHeight=802
+PASS Suggestions still appear for typed words
+PASS Keyboard height unchanged after suggestions come and go
+PASS navigation overlay: actual system insets delivered
+FAIL navigation overlay: bottom content is above navigation
+NOTE navigation overlay not applied by this emulator (same result with 0.1.0-beta2): navigation overlay: bottom content is above navigation
+PASS left: actual system insets delivered
+PASS left: bottom content is above navigation
+PASS left: side controls do not overlap content
+PASS left: frame wraps content with no extra top band
+MEASURE left navBottom=126 paddingBottom=0 rootHeight=802 frameHeight=802
+PASS right: actual system insets delivered
+PASS right: bottom content is above navigation
+PASS right: side controls do not overlap content
+PASS right: frame wraps content with no extra top band
+MEASURE right navBottom=126 paddingBottom=0 rootHeight=802 frameHeight=802
+PASS split: actual system insets delivered
+PASS split: bottom content is above navigation
+PASS split: side controls do not overlap content
+PASS split: frame wraps content with no extra top band
+MEASURE split navBottom=126 paddingBottom=0 rootHeight=802 frameHeight=802
+PASS floating: actual system insets delivered
+PASS floating: bottom content is above navigation
+PASS floating: side controls do not overlap content
+PASS floating: frame wraps content with no extra top band
+MEASURE floating navBottom=126 paddingBottom=0 rootHeight=802 frameHeight=802
+PASS emoji panel: actual system insets delivered
+PASS emoji panel: bottom content is above navigation
+PASS emoji panel: side controls do not overlap content
+PASS emoji panel: frame wraps content with no extra top band
+MEASURE emoji panel navBottom=126 paddingBottom=0 rootHeight=802 frameHeight=802
+TOTAL PASSED: 29
+
+== RuntimeChecks
+PASS APK has no internet permission
+PASS Only audio and vibration permissions requested
+PASS Glide disabled by default
+PASS Autocorrect disabled by default
+PASS Clipboard history opt-in
+PASS UK English default
+PASS Invalid theme setting rejected without changing height
+PASS Full bundled UK lexicon loads on Android
+PASS Explicit personal dictionary write
+PASS Private dictionary encrypted at rest
+PASS Letters, automatic sentence capitalisation and space through real InputConnection
+PASS Backspace through InputConnection
+PASS Double-space punctuation
+PASS UK symbol layer and return to letters
+PASS Double-shift caps lock
+PASS Joined emoji insertion
+PASS Joined emoji removed as a complete grapheme
+PASS 3,963 emoji catalog loads
+PASS Clipboard opt-in panel opens
+PASS Clipboard text history opt-in
+PASS Sensitive clipboard flag respected
+PASS Password field recognised
+PASS Password field shows no suggestions
+PASS Private field does not enable clipboard
+PASS Version 1.0.1, versionCode 4
+PASS Torus tag on the launcher activity
+PASS Suggestions keep proper capitals (London)
+PASS Missing apostrophe offered as I'm
+PASS Auto-correction still works in ordinary text
+PASS No auto-correction or double-space full stop in web addresses
+PASS Phone fields open the phone pad
+PASS Phone pad types + * and #
+PASS Backspace in an empty field is safe
+PASS Floating position: 0% is the left edge, 100% the right
+PASS About says Developed by Jonathan Jackson
+PASS About shows the installed version
+PASS Back returns to the previous settings page
+PASS Back from a page returns to the settings home
+PASS Settings page opens: languages
+PASS Settings page opens: preferences
+PASS Settings page opens: theme
+PASS Settings page opens: corrections
+PASS Settings page opens: glide
+PASS Settings page opens: voice
+PASS Settings page opens: media
+PASS Settings page opens: clipboard
+PASS Settings page opens: dictionary
+PASS Settings page opens: privacy
+PASS Settings page opens: backup
+PASS Settings page opens: about
+PASS Settings page opens: licences
+PASS Settings page opens: help
+PASS 60 original offline media items bundled
+PASS Bundled voice model unpacks without downloads
+PASS Native offline speech engine loads and processes audio
+TOTAL PASSED: 55
+
+== NativeChecks
+PASS Bundled emoji font loads and renders smile glyph on Android 10
+PASS Bundled font supports joined family glyph
+PASS Both English dictionaries load on Android
+PASS Bundled speech model prepares locally without downloads
+PASS Native offline engine processes audio and returns a recognition result
+TOTAL PASSED: 5
+
+Note: the one FAIL is the 'navigation overlay' step, which this emulator does not apply (the same result as 0.1.0-beta2 and 1.0.0).

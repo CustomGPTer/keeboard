@@ -1,0 +1,297 @@
+PASS UK dictionary exceeds 100,000 forms
+PASS US dictionary exceeds 100,000 forms
+PASS UK recognises colour
+PASS UK recognises organise
+PASS UK recognises travelling
+PASS UK recognises dictionary
+PASS UK recognises privacy
+PASS UK recognises keyboard
+PASS UK recognises can't
+PASS UK recognises shouldn't
+PASS UK recognises comprehensive
+PASS UK recognises unbelievably
+PASS UK recognises recorder
+PASS US recognises color
+PASS US recognises organize
+PASS US recognises traveling
+PASS Curly apostrophes normalised
+PASS Trailing word after punctuation
+PASS Word boundary after space
+PASS One-edit correction
+PASS Transposition correction
+PASS Dictionary completion
+PASS Explicit personal word
+PASS Personal word ranks first, written as it was added
+PASS Place names keep their capital
+PASS The pronoun I is a capital
+PASS I'm is offered with a capital
+PASS Day names keep their capital
+PASS Words that are also ordinary words stay lower case
+PASS Initialisms keep their capitals
+PASS A missing apostrophe is suggested
+PASS Swapped letters count as one edit for auto-correction
+PASS Edit distance otherwise unchanged
+PASS Unknown words stay unknown
+PASS No implicit context learning
+PASS Optional simple next-word rules
+PASS Repeated word grammar
+PASS Basic grammar advice
+PASS Original swipe engine recognises hello in [hello, help, hero]
+PASS Original swipe engine recognises world in [world, wield, worked]
+PASS Original swipe engine recognises keyboard in [keyboard, keyboarded, keypad]
+PASS Original swipe engine recognises privacy in [privacy, primacy, plutocracy]
+PASS Edit distance substitution
+PASS Edit distance insertion
+PASS Edit distance rejects far words
+PASS Random input bounded 0
+PASS Random input bounded 1
+PASS Random input bounded 2
+PASS Random input bounded 3
+PASS Random input bounded 4
+PASS Random input bounded 5
+PASS Random input bounded 6
+PASS Random input bounded 7
+PASS Random input bounded 8
+PASS Random input bounded 9
+PASS Random input bounded 10
+PASS Random input bounded 11
+PASS Random input bounded 12
+PASS Random input bounded 13
+PASS Random input bounded 14
+PASS Random input bounded 15
+PASS Random input bounded 16
+PASS Random input bounded 17
+PASS Random input bounded 18
+PASS Random input bounded 19
+PASS Random input bounded 20
+PASS Random input bounded 21
+PASS Random input bounded 22
+PASS Random input bounded 23
+PASS Random input bounded 24
+PASS Random input bounded 25
+PASS Random input bounded 26
+PASS Random input bounded 27
+PASS Random input bounded 28
+PASS Random input bounded 29
+PASS Random input bounded 30
+PASS Random input bounded 31
+PASS Random input bounded 32
+PASS Random input bounded 33
+PASS Random input bounded 34
+PASS Random input bounded 35
+PASS Random input bounded 36
+PASS Random input bounded 37
+PASS Random input bounded 38
+PASS Random input bounded 39
+PASS Random input bounded 40
+PASS Random input bounded 41
+PASS Random input bounded 42
+PASS Random input bounded 43
+PASS Random input bounded 44
+PASS Random input bounded 45
+PASS Random input bounded 46
+PASS Random input bounded 47
+PASS Random input bounded 48
+PASS Random input bounded 49
+PASS Random input bounded 50
+PASS Random input bounded 51
+PASS Random input bounded 52
+PASS Random input bounded 53
+PASS Random input bounded 54
+PASS Random input bounded 55
+PASS Random input bounded 56
+PASS Random input bounded 57
+PASS Random input bounded 58
+PASS Random input bounded 59
+PASS Random input bounded 60
+PASS Random input bounded 61
+PASS Random input bounded 62
+PASS Random input bounded 63
+PASS Random input bounded 64
+PASS Random input bounded 65
+PASS Random input bounded 66
+PASS Random input bounded 67
+PASS Random input bounded 68
+PASS Random input bounded 69
+PASS Random input bounded 70
+PASS Random input bounded 71
+PASS Random input bounded 72
+PASS Random input bounded 73
+PASS Random input bounded 74
+PASS Random input bounded 75
+PASS Random input bounded 76
+PASS Random input bounded 77
+PASS Random input bounded 78
+PASS Random input bounded 79
+PASS Random input bounded 80
+PASS Random input bounded 81
+PASS Random input bounded 82
+PASS Random input bounded 83
+PASS Random input bounded 84
+PASS Random input bounded 85
+PASS Random input bounded 86
+PASS Random input bounded 87
+PASS Random input bounded 88
+PASS Random input bounded 89
+PASS Random input bounded 90
+PASS Random input bounded 91
+PASS Random input bounded 92
+PASS Random input bounded 93
+PASS Random input bounded 94
+PASS Random input bounded 95
+PASS Random input bounded 96
+PASS Random input bounded 97
+PASS Random input bounded 98
+PASS Random input bounded 99
+PASS Random input bounded 100
+PASS Random input bounded 101
+PASS Random input bounded 102
+PASS Random input bounded 103
+PASS Random input bounded 104
+PASS Random input bounded 105
+PASS Random input bounded 106
+PASS Random input bounded 107
+PASS Random input bounded 108
+PASS Random input bounded 109
+PASS Random input bounded 110
+PASS Random input bounded 111
+PASS Random input bounded 112
+PASS Random input bounded 113
+PASS Random input bounded 114
+PASS Random input bounded 115
+PASS Random input bounded 116
+PASS Random input bounded 117
+PASS Random input bounded 118
+PASS Random input bounded 119
+PASS Random input bounded 120
+PASS Random input bounded 121
+PASS Random input bounded 122
+PASS Random input bounded 123
+PASS Random input bounded 124
+PASS Random input bounded 125
+PASS Random input bounded 126
+PASS Random input bounded 127
+PASS Random input bounded 128
+PASS Random input bounded 129
+PASS Random input bounded 130
+PASS Random input bounded 131
+PASS Random input bounded 132
+PASS Random input bounded 133
+PASS Random input bounded 134
+PASS Random input bounded 135
+PASS Random input bounded 136
+PASS Random input bounded 137
+PASS Random input bounded 138
+PASS Random input bounded 139
+PASS Random input bounded 140
+PASS Random input bounded 141
+PASS Random input bounded 142
+PASS Random input bounded 143
+PASS Random input bounded 144
+PASS Random input bounded 145
+PASS Random input bounded 146
+PASS Random input bounded 147
+PASS Random input bounded 148
+PASS Random input bounded 149
+PASS Random input bounded 150
+PASS Random input bounded 151
+PASS Random input bounded 152
+PASS Random input bounded 153
+PASS Random input bounded 154
+PASS Random input bounded 155
+PASS Random input bounded 156
+PASS Random input bounded 157
+PASS Random input bounded 158
+PASS Random input bounded 159
+PASS Random input bounded 160
+PASS Random input bounded 161
+PASS Random input bounded 162
+PASS Random input bounded 163
+PASS Random input bounded 164
+PASS Random input bounded 165
+PASS Random input bounded 166
+PASS Random input bounded 167
+PASS Random input bounded 168
+PASS Random input bounded 169
+PASS Random input bounded 170
+PASS Random input bounded 171
+PASS Random input bounded 172
+PASS Random input bounded 173
+PASS Random input bounded 174
+PASS Random input bounded 175
+PASS Random input bounded 176
+PASS Random input bounded 177
+PASS Random input bounded 178
+PASS Random input bounded 179
+PASS Random input bounded 180
+PASS Random input bounded 181
+PASS Random input bounded 182
+PASS Random input bounded 183
+PASS Random input bounded 184
+PASS Random input bounded 185
+PASS Random input bounded 186
+PASS Random input bounded 187
+PASS Random input bounded 188
+PASS Random input bounded 189
+PASS Random input bounded 190
+PASS Random input bounded 191
+PASS Random input bounded 192
+PASS Random input bounded 193
+PASS Random input bounded 194
+PASS Random input bounded 195
+PASS Random input bounded 196
+PASS Random input bounded 197
+PASS Random input bounded 198
+PASS Random input bounded 199
+PASS Random input bounded 200
+PASS Random input bounded 201
+PASS Random input bounded 202
+PASS Random input bounded 203
+PASS Random input bounded 204
+PASS Random input bounded 205
+PASS Random input bounded 206
+PASS Random input bounded 207
+PASS Random input bounded 208
+PASS Random input bounded 209
+PASS Random input bounded 210
+PASS Random input bounded 211
+PASS Random input bounded 212
+PASS Random input bounded 213
+PASS Random input bounded 214
+PASS Random input bounded 215
+PASS Random input bounded 216
+PASS Random input bounded 217
+PASS Random input bounded 218
+PASS Random input bounded 219
+PASS Random input bounded 220
+PASS Random input bounded 221
+PASS Random input bounded 222
+PASS Random input bounded 223
+PASS Random input bounded 224
+PASS Random input bounded 225
+PASS Random input bounded 226
+PASS Random input bounded 227
+PASS Random input bounded 228
+PASS Random input bounded 229
+PASS Random input bounded 230
+PASS Random input bounded 231
+PASS Random input bounded 232
+PASS Random input bounded 233
+PASS Random input bounded 234
+PASS Random input bounded 235
+PASS Random input bounded 236
+PASS Random input bounded 237
+PASS Random input bounded 238
+PASS Random input bounded 239
+PASS Random input bounded 240
+PASS Random input bounded 241
+PASS Random input bounded 242
+PASS Random input bounded 243
+PASS Random input bounded 244
+PASS Random input bounded 245
+PASS Random input bounded 246
+PASS Random input bounded 247
+PASS Random input bounded 248
+PASS Random input bounded 249
+250 random queries ms=211
+TOTAL PASSED: 295

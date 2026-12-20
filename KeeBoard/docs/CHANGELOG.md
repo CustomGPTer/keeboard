@@ -1,0 +1,68 @@
+# KeeBoard changes
+
+## 1.0.4 — 19 December 2026
+
+- Autofill offers no longer float over the keys. Your saved name, email, passwords and addresses from Google or Samsung autofill now always appear as chips in the suggestion bar, or in the toolbar row when the suggestion strip is off (tap ✕ to bring the tools back). The keyboard's height never changes.
+- New setting: Settings › Suggestions › Autofill offers. Form fields only (the default) shows offers in sign-in, name, email, address, phone and card boxes, and never in message or chat boxes. Everywhere shows them in any box. Off never shows them.
+- Android draws each chip, so KeeBoard never sees the details unless you tap one.
+- If a floating bubble still appears, your autofill service does not support keyboard chips. Turn it off or change it in Android Settings › Passwords and autofill.
+
+## 1.0.3 — 17 December 2026
+
+- Much better predictive text. Suggestions are now ranked by how common each word really is and by the word before, so typing "sho" after "that" offers should, show and shows instead of she, shop and so.
+- Typos are allowed for: a neighbouring key, a swapped pair, a missed or doubled letter. "tyoing" offers typing, "csn" offers can, "mae" offers made, "space ba" offers bar.
+- Next-word suggestions are now on by default: after a space the bar offers the words most likely to come next (sometimes → it, bottom → of, thank → you), and I, The, Thanks at the start of a sentence. They follow Shift and auto-capitals.
+- Names and abbreviations (Ba, PAC, Ty, Mae) are no longer offered for ordinary lower-case words.
+- The best suggestion is now in the middle of the bar, in bold, with the next two either side.
+- Auto-correction knows more common slips (csn → can, jsut → just, wierd → weird, freind → friend) and still never changes real words, names or your personal words. A lone "i" becomes "I".
+- Fixed: the bottom row with the space bar could sometimes sit hidden under the phone's navigation bar until the keyboard redrew.
+- Everything is still worked out on the phone. Word frequencies and word pairs come from wordfreq and SymSpell / Google Books Ngram data (About › Licences).
+
+## 1.0.2 — 17 December 2026
+
+- Your saved name, email and passwords from Google or Samsung autofill now show as chips in the suggestion bar (Android 11 and newer). This replaces the floating bubble that Android drew over the keys. Android draws each chip, so the keyboard never sees the details unless you tap one.
+- The area behind the phone's navigation bar is now filled with the keyboard's background colour, so it is no longer see-through on Samsung phones and Android 15 or newer.
+- Auto-correction is now on by default and much stricter. It fixes only obvious misspellings when you press space, such as teh, recieve or becuase. It never changes real words, names, your personal words, or email, web and password boxes.
+- Press backspace straight after a correction to put back what you typed. That word is then left alone.
+- New ready-made themes in Settings › Theme: Dark, Light, Torus, Midnight, Slate, Forest and Ocean. Custom colours still work on top of any theme.
+
+## 1.0.1 — 16 December 2026
+
+- The suggestion bar now stays in place whenever word suggestions are on. It is blank until there is something to suggest, so the keyboard no longer jumps up and down as you type. In password and private fields it stays blank.
+- Keys are 15% shorter by default. New Key height setting (Settings › Preferences › Layout, 70% to 120%) to change it. The suggestion bar and toolbar keep their size.
+
+## 1.0.0 — 13 December 2026
+
+KeeBoard is out of beta.
+
+Fixes found in the error check:
+- Back now works through the settings pages on Android 13 to 16. Apps that target Android 16 no longer receive the old back call, so the back gesture used to close settings from any page.
+- A background picture is always saved at 1,600 pixels or less. Before, some photos (around 1,600 to 3,200 pixels) were saved at full size, and any backup or theme holding one could not be restored. Older backups with a large picture now restore too.
+- Importing a theme checks every setting before anything is saved, so a bad file no longer changes the background on its own.
+- Backspace now works in apps that do not tell the keyboard what is before the cursor (some terminals and web pages), and at the start of a field.
+- Settings opened from the keyboard (Import, Help, Manage shortcuts, More layout settings) always open on the page asked for.
+- Floating position: 0% is now the left edge and 100% the right. It was the wrong way round.
+- Phone number fields get a phone pad with +, * and #.
+- Auto-correction, the double-space full stop and auto-space after punctuation stay out of email addresses, web addresses and fields that ask for no suggestions.
+- Suggestions keep proper capitals: London, Monday, IBM, I, I'm, and personal words as you added them (KeeBoard, not keeboard).
+- A missing apostrophe is suggested first: im gives I'm, dont gives don't.
+- The best completion of what you typed stays in the suggestion row (mond offers Monday).
+- Layout and size shows readable names and ticks the current layout.
+- The keyboard background picture is read again only when it changes, not every time a text box opens.
+
+Also new:
+- About: version read from the app, Developed by Jonathan Jackson, website, Check for updates (opens torusapps.com/keeboard; KeeBoard itself never goes online), More apps, privacy policy and hello@torusapps.com.
+- A 2.5 second opening screen when KeeBoard is opened from the launcher, and a dark Android 12+ start-up screen with no white flash.
+- The Torus tag, so Torus Apps can see and update KeeBoard.
+
+No new permissions: microphone and vibration only, still no internet. Same package and signing key; installs over 0.1.0-beta2 and keeps your settings and words.
+
+## 0.1.0-beta2 — 21 November 2026
+
+- Keep all keyboard panels above system navigation buttons or gesture controls, using current system insets and accounting for space already reserved by Android.
+- Protect the sides when navigation controls or a display cutout are at a side in landscape.
+- Collapse the suggestion row when it contains no suggestions, removing the unused 34 dp band above the toolbar.
+- Keep the IME window outside its content transparent.
+- Retain the original signing identity and package, with versionCode 2 for an in-place update.
+
+No permissions, bundled data, learning/clipboard defaults or network behaviour changed. Translation remains entirely excluded.

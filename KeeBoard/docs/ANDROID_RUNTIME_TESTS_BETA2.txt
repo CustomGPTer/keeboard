@@ -1,0 +1,44 @@
+INSTRUMENTATION_RESULT: stream=PASS APK has no internet permission
+PASS Only audio and vibration permissions requested
+PASS Glide disabled by default
+PASS Autocorrect disabled by default
+PASS Clipboard history opt-in
+PASS UK English default
+PASS Invalid theme setting rejected without changing height
+PASS Full bundled UK lexicon loads on Android
+PASS Explicit personal dictionary write
+PASS Private dictionary encrypted at rest
+PASS Letters, automatic sentence capitalisation and space through real InputConnection
+PASS Backspace through InputConnection
+PASS Double-space punctuation
+PASS UK symbol layer and return to letters
+PASS Double-shift caps lock
+PASS Joined emoji insertion
+PASS Joined emoji removed as a complete grapheme
+PASS 3,963 emoji catalog loads
+PASS Clipboard opt-in panel opens
+PASS Clipboard text history opt-in
+PASS Sensitive clipboard flag respected
+PASS Password field recognised
+PASS Password field hides suggestions
+PASS Private field does not enable clipboard
+PASS Settings page opens: languages
+PASS Settings page opens: preferences
+PASS Settings page opens: theme
+PASS Settings page opens: corrections
+PASS Settings page opens: glide
+PASS Settings page opens: voice
+PASS Settings page opens: media
+PASS Settings page opens: clipboard
+PASS Settings page opens: dictionary
+PASS Settings page opens: privacy
+PASS Settings page opens: backup
+PASS Settings page opens: about
+PASS Settings page opens: licences
+PASS Settings page opens: help
+PASS 60 original offline media items bundled
+PASS Bundled voice model unpacks without downloads
+PASS Native offline speech engine loads and processes audio
+TOTAL PASSED: 41
+
+INSTRUMENTATION_CODE: -1
