@@ -1,4 +1,4 @@
-# KeeBoard 1.0.5
+# KeeBoard 1.0.6
 
 Original offline keyboard application developed by Jonathan Jackson. Translation is completely excluded. Package: com.jonjackson.keeboard; versionCode: 8; Android 10+.
 

@@ -4,4 +4,6 @@
  <instrumentation android:name="com.jonjackson.keeboard.validation.RuntimeChecks" android:targetPackage="com.jonjackson.keeboard" android:label="KeeBoard runtime checks"/>
  <instrumentation android:name="com.jonjackson.keeboard.validation.NativeChecks" android:targetPackage="com.jonjackson.keeboard" android:label="KeeBoard native checks"/>
  <instrumentation android:name="com.jonjackson.keeboard.validation.NavigationChecks" android:targetPackage="com.jonjackson.keeboard" android:label="KeeBoard navigation spacing checks"/>
+ <instrumentation android:name="com.jonjackson.keeboard.validation.AuditChecks" android:targetPackage="com.jonjackson.keeboard" android:label="KeeBoard fault checks"/>
+ <instrumentation android:name="com.jonjackson.keeboard.validation.UpdateChecks" android:targetPackage="com.jonjackson.keeboard" android:label="KeeBoard update checks"/>
 </manifest>

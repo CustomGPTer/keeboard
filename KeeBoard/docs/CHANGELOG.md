@@ -1,5 +1,38 @@
 # KeeBoard changes
 
+## 1.0.6 — 25 December 2026
+
+A full check of the app, with every confirmed fault fixed. No new permissions, still no internet access. Your words, shortcuts, clips, emojis and settings are kept.
+
+Typing
+- Fast two-thumb typing no longer drops letters. When the second key went down before the first came up, one of the two was lost.
+- Auto-correction leaves real names and words alone: Theo, Idris, Southwark, yoghurt, grandad, crypto and about 1,650 more used to be changed (Theo became The).
+- After you tap a suggestion: no stray space at the start of the next line or inside a word you go back to fix, one tap of space no longer turns into a full stop, and a comma or full stop closes up to the word.
+- A suggestion tapped with the cursor inside a word replaces the whole word. A next word tapped after a comma gets its space. An opening quote mark is kept.
+- The arrow keys and the space bar slide step over a whole emoji instead of splitting it.
+- The symbols page and the emoji panel stay open when an app refreshes its text box.
+- Capitals follow what the app asks for: none in username and email boxes, every word in name boxes, every letter in postcode boxes. Caps Lock applies to suggestions.
+- Swipe alternatives go once you move to another word.
+
+Private data and clipboard
+- Private data over 4 MB can be opened again. Before, a large clipboard could lock you out of your words, shortcuts and clips.
+- One failed save no longer stops all later ones, and clearing the clipboard or resetting works even when the phone's storage is full.
+- Restoring a backup works when the saved data can't be opened, and an empty backup is never written in that case.
+- Every part of a copy with several parts is kept, and a copy made while another item expires is no longer lost.
+- A long unbroken copy no longer freezes the clipboard panel.
+- Moving the phone's clock back no longer keeps copied items longer than their timer.
+
+Screens
+- Screen readers such as TalkBack can read the keys.
+- Suggestions are readable in the light theme, and hint text in dark settings.
+- Emojis in the panel are shown at full strength and fit their cells in the narrow layouts. The right group is highlighted, and groups work after a search.
+- The pop-up for the top row of keys is no longer cut off. Text on the keyboard and in settings fits at the largest text size.
+- Photo backgrounds are the right way up and no longer squashed.
+- The Layout panel works in landscape, and turning the phone keeps the open settings page.
+- Android 15 and later: the clock and battery show on the light settings page, and the keyboard no longer covers the end of a page.
+- KeeBoard no longer closes if the phone's Files app is switched off, and a refused microphone leads to the setting that allows it.
+- Adding a word says so when the word can't be added. Help has been corrected.
+
 ## 1.0.4 — 19 December 2026
 
 - Autofill offers no longer float over the keys. Your saved name, email, passwords and addresses from Google or Samsung autofill now always appear as chips in the suggestion bar, or in the toolbar row when the suggestion strip is off (tap ✕ to bring the tools back). The keyboard's height never changes.

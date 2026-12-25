@@ -1,0 +1,206 @@
+KeeBoard 1.0.6 (versionCode 9): Android checks, 25 December 2026
+APK SHA-256 cfa9fdfb0d8688b7afa7ef2564d942b9625be74af7cd54dce559cae18b2205ea
+Android 10 (API 29) software emulator. Android 15 was not run: KP-42 and KP-43 only do their full check there.
+Engine tests: 447 passed.
+navigation overlay: not applied by this emulator (same result in every earlier version).
+
+== RuntimeChecks
+PASS APK has no internet permission
+PASS Only audio and vibration permissions requested
+PASS Glide disabled by default
+PASS Auto-correct on by default
+PASS Clipboard history opt-in
+PASS UK English default
+PASS Invalid theme setting rejected without changing height
+PASS Full bundled UK lexicon loads on Android
+PASS Explicit personal dictionary write
+PASS Private dictionary encrypted at rest
+PASS Letters, automatic sentence capitalisation and space through real InputConnection
+PASS Backspace through InputConnection
+PASS Double-space punctuation
+PASS UK symbol layer and return to letters
+PASS Double-shift caps lock
+PASS Joined emoji insertion
+PASS Joined emoji removed as a complete grapheme
+PASS 3,963 emoji catalog loads
+PASS Clipboard opt-in panel opens
+PASS Clipboard text history opt-in
+PASS Sensitive clipboard flag respected
+PASS Password field recognised
+PASS Password field shows no suggestions
+PASS Private field does not enable clipboard
+PASS Version 1.0.6, versionCode 9
+PASS Typing 'that sho' offers should
+PASS Typo 'tyoing' offers typing
+PASS Next word after 'thank' offers you
+PASS Auto-correct csn -> can on space: We can
+PASS Lone i becomes I: Yes I
+PASS Torus theme preset
+PASS Torus Pro theme only in Pro
+PASS Navigation strip painted in the keyboard background
+PASS Torus tag on the launcher activity
+PASS Suggestions keep proper capitals (London)
+PASS Missing apostrophe offered as I'm
+PASS Auto-correction still works in ordinary text
+PASS Backspace straight after undoes the correction
+PASS Undone word is left alone
+PASS Real words are not changed
+PASS Unclear misspellings are left alone
+PASS No auto-correction or double-space full stop in web addresses
+PASS Phone fields open the phone pad
+PASS Phone pad types + * and #
+PASS Backspace in an empty field is safe
+PASS Floating position: 0% is the left edge, 100% the right
+PASS About says Developed by Jonathan Jackson
+PASS About shows the installed version
+PASS Back returns to the previous settings page
+PASS Back from a page returns to the settings home
+PASS Settings page opens: languages
+PASS Settings page opens: preferences
+PASS Settings page opens: theme
+PASS Settings page opens: corrections
+PASS Settings page opens: glide
+PASS Settings page opens: voice
+PASS Settings page opens: media
+PASS Settings page opens: clipboard
+PASS Settings page opens: dictionary
+PASS Settings page opens: privacy
+PASS Settings page opens: backup
+PASS Settings page opens: about
+PASS Settings page opens: licences
+PASS Settings page opens: help
+PASS 60 original offline media items bundled
+PASS Bundled voice model unpacks without downloads
+PASS Native offline speech engine loads and processes audio
+PASS Autofill rule: chat box is not a form field
+PASS Autofill rule: a message box never counts from its wording
+PASS Autofill rule: search box is not a form field
+PASS Autofill rule: shipping does not count as PIN
+PASS Autofill rule: Username box
+PASS Autofill rule: PIN box
+PASS Autofill rule: email box
+PASS Autofill rule: password box
+PASS Autofill rule: name box
+PASS Autofill rule: address box
+PASS Autofill rule: phone box
+PASS Autofill offers default to Form fields only
+PASS Strip off: no suggestion bar
+PASS Strip off: autofill chip shown in the toolbar row
+PASS Strip off: toolbar row keeps its height with chips (63 px)
+PASS Strip off: cross to hide offers
+PASS Cross hides offers and brings the tools back
+PASS Off: offers never shown
+PASS Strip on: chip shown in the suggestion bar in an email box
+PASS Form fields only: no offers in a message box
+PASS Everywhere: offers shown in a message box
+TOTAL PASSED: 88
+
+== NativeChecks
+PASS Bundled emoji font loads and renders smile glyph on Android 10
+PASS Bundled font supports joined family glyph
+PASS Both English dictionaries load on Android
+PASS Bundled speech model prepares locally without downloads
+PASS Native offline engine processes audio and returns a recognition result
+TOTAL PASSED: 5
+
+== NavigationChecks
+PASS Actual KeeBoard input connection available
+PASS Empty suggestion bar stays in place
+PASS Idle keyboard is suggestion bar, toolbar and keys (root=419 bar=47 toolbar=63 keys=309)
+PASS normal: actual system insets delivered
+PASS normal: bottom content is above navigation
+PASS normal: side controls do not overlap content
+PASS normal: frame wraps content with no extra top band
+PASS Suggestions still appear for typed words
+PASS Keyboard height unchanged after suggestions come and go
+PASS navigation overlay: actual system insets delivered
+FAIL navigation overlay: bottom content is above navigation
+NOTE navigation overlay not applied by this emulator (same result with 0.1.0-beta2): navigation overlay: bottom content is above navigation
+PASS left: actual system insets delivered
+PASS left: bottom content is above navigation
+PASS left: side controls do not overlap content
+PASS left: frame wraps content with no extra top band
+PASS right: actual system insets delivered
+PASS right: bottom content is above navigation
+PASS right: side controls do not overlap content
+PASS right: frame wraps content with no extra top band
+PASS split: actual system insets delivered
+PASS split: bottom content is above navigation
+PASS split: side controls do not overlap content
+PASS split: frame wraps content with no extra top band
+PASS floating: actual system insets delivered
+PASS floating: bottom content is above navigation
+PASS floating: side controls do not overlap content
+PASS floating: frame wraps content with no extra top band
+PASS emoji panel: actual system insets delivered
+PASS emoji panel: bottom content is above navigation
+PASS emoji panel: side controls do not overlap content
+PASS emoji panel: frame wraps content with no extra top band
+TOTAL PASSED: 29
+
+== AuditChecks (one for each fault fixed)
+PASS KP-01 Two overlapping key presses both type (first finger up first)
+PASS KP-01 Two overlapping key presses both type (second finger up first)
+PASS KP-01 Shift held with one thumb while the other types
+PASS KP-03 No stray space at the start of a new line after using a suggestion
+PASS KP-03 No stray space inside a word fixed after using a suggestion
+PASS KP-03 No stray space after something pasted or an emoji
+PASS KP-04 Space after a suggestion doesn't become a full stop
+PASS KP-04 Double-tapping space still types a full stop
+PASS KP-04 Auto-space after punctuation: the user's own space isn't doubled and … stays together
+PASS KP-05 Arrow keys step over a whole emoji
+PASS KP-06 A suggestion tapped inside a word replaces the whole word
+PASS KP-07 A next word after a comma gets its space
+PASS KP-08 Symbols page and panels stay when the app refreshes its text box
+PASS KP-08 A different kind of box still resets the keyboard
+PASS KP-09 No capital in a box that doesn't ask for one
+PASS KP-09 No capital in a web email box
+PASS KP-09 Every word capitalised in a name box, every letter in a postcode box
+PASS KP-09 Sentence capitals still work in a message box
+PASS KP-10 Caps Lock applies to suggestions
+PASS KP-11 An opening quote mark survives a suggestion
+PASS KP-12 Swipe alternatives go once the cursor moves to another word
+PASS KP-02 Real names and words aren't auto-corrected
+PASS KP-13 Private data over 4 MB can be opened again
+PASS KP-14 Saving works again after one failed save
+PASS KP-15 Restoring a backup works when the saved data can't be opened
+PASS KP-16 An empty backup isn't written when the saved data can't be opened
+PASS KP-19 A copy made while another item expires isn't lost
+PASS KP-20 Every part of a multi-part copy is kept
+PASS KP-20 A copy with something that can't be kept is left alone
+PASS KP-18 Clearing the clipboard works even when the phone's storage is full
+PASS KP-18 Reset works even when the phone's storage is full
+PASS KP-21 A long unbroken copy doesn't freeze the clipboard
+PASS KP-23 A half-copied sticker is repaired
+PASS KP-49 Moving the phone's clock back doesn't keep a copy longer
+PASS KP-52 The settings title is level with its Back arrow
+PASS KP-30 Light theme: words in the suggestion bar are readable
+PASS KP-31 The chosen emoji group is highlighted, and works after a search
+PASS KP-32 Emojis fit their cells in the narrow layouts
+PASS KP-33 A pop-up on the top row stays inside the keyboard
+PASS KP-50 A screen reader is told which key the finger is on, and can focus it
+PASS KP-34 Adding a word reports when it can't be added
+PASS KP-35 A photo background is the right way up
+PASS KP-36 A square photo background isn't squashed
+PASS KP-37 Turning the phone keeps the open settings page
+PASS KP-38 Dark settings: hints in text boxes are readable
+PASS KP-42 Android 15+: the clock and battery are readable on the light settings page
+PASS KP-43 Android 15+: the keyboard doesn't cover the end of a settings page
+PASS KP-44 A refused microphone leads to the app's own settings
+NOTE KP-44 tapped DENY
+NOTE KP-44 tapped DENY & DON’T ASK AGAIN
+PASS KP-45 No crash when the phone's Files app is switched off
+PASS KP-46 Landscape: the Layout panel changes the landscape height and scrolls
+PASS KP-47 Largest system text: suggestions and buttons aren't cut off
+PASS KP-53 Largest system text: the settings Back arrow and titles aren't cut off
+PASS KP-54 Emojis in the panel are shown at full strength, not faded
+PASS KP-40 Help matches the app
+
+== UpdateChecks: 1.0.5 with saved data, 1.0.6 installed over it
+PASS words
+PASS shortcut
+PASS clips
+PASS recent emoji
+PASS favourite emoji
+PASS settings
+PASS no error
