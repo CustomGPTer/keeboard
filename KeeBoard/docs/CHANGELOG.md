@@ -1,5 +1,10 @@
 # KeeBoard changes
 
+## 1.1.1 — 28 December 2026
+
+- "Reset all private data" now clears the learned aim as well.
+- The wording in Settings and Help matches what the app learns: averages of where your thumbs land, and no words.
+
 ## 1.1.0 — 28 December 2026
 
 Better typing, worked out from a recording of real typing. No new permissions, still no internet access.

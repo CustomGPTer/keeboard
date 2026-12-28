@@ -10,6 +10,8 @@ A keyboard sees everything you type, so it has to be trustworthy. This page expl
 
 It does not protect against a phone that is already compromised, or the app you are typing into: that app still receives what you type, as with any keyboard. For a private clipboard, burn timers and a PIN lock, use KeeBoard Pro.
 
+**Learned aim is numbers only.** Learn my aim is on until you turn it off. For each letter key it keeps a count and two averages of where taps land, in `aim.xml` in the app's private storage. It holds no text, is never exported or backed up, learns nothing in password, private, email or web boxes or in Incognito, and is cleared by its switch, Forget my aim or Reset all private data (`AimLearner.java`).
+
 ## Permissions
 
 Microphone (only for voice typing you start) and vibration (key feedback). No internet, no contacts, no storage access, no adverts, no trackers and no analytics.
