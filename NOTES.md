@@ -1,17 +1,14 @@
-## KeeBoard 1.0.6
+KeeBoard 1.1.0
 
-A full check of the keyboard, with every confirmed fault fixed.
+Better typing, worked out from a recording of real typing. No new permissions, and still no internet access. It installs over your current version and keeps everything.
 
-- **Fast typing.** Two-thumb typing no longer drops letters.
-- **Auto-correction** leaves real names and words alone. Theo, Southwark, yoghurt, grandad and about 1,650 more used to be changed.
-- **Suggestions** no longer leave stray spaces or full stops, replace the whole word when the cursor is inside it, and follow Caps Lock.
-- **Capitals** follow what the app asks for: none in email boxes, every word in name boxes.
-- **Your data is safer.** A large clipboard can't lock you out of your words and clips any more, one failed save doesn't stop later ones, and backups restore even when the saved data is damaged.
-- **Clipboard.** Every part of a copy is kept, and a long copy no longer freezes the panel.
-- **Screen readers** such as TalkBack can read the keys.
-- **Easier to read.** Suggestions in the light theme, emojis at full strength, and nothing cut off at the largest text size.
-- **Backgrounds** made from photos are the right way up and not squashed.
-
-Your words, shortcuts, clips, emojis and settings are kept. No new permissions, and still no internet access.
+- **Words ending in s.** A slip off the last s is put right: "ladderd" becomes "ladders". It used to lose the s.
+- **Apostrophes.** thats, hes, shes, theres, whats, im, cant, wont, youre and others are fixed when you press space.
+- **Plurals** are offered beside the word: pump, pumps.
+- **Learn my aim.** The edges between letters move to where your thumbs land. It keeps averages for each key on your phone, never what you type, and learns nothing in password, email or private boxes. There is a switch and a "Forget my aim" button.
+- **Tidy spaces.** A space typed just before . , ! or ? is taken out, and so is a second space after them. There is a switch.
+- **259 site and trade words** such as scaffolder, formwork, penstock, telehandler, LOLER and COSHH.
+- **Suggestions** leave out swear words, offer British spellings such as licence, and pick better next words.
+- **The strips beside A and L** now type those letters.
 
 Download KeeBoard.apk below, or from https://torusapps.com/keeboard/
